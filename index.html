@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For You, With Love ♡</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="gradient"></div><div class="grain"></div>
+<div class="floaters" aria-hidden="true"><span>♡</span><span>✧</span><span>୨୧</span><span>♡</span><span>✦</span><span>♡</span><span>❀</span></div>
+<audio id="music" src="song1.mp3" loop preload="none"></audio><button class="music" id="musicBtn">♫ <small>music</small></button>
+<main class="shell">
+<div class="progress"><i class="active"></i><i></i><i></i><i></i></div>
+<section class="page active" id="page1">
+<div class="kicker">a letter that found its way to you</div>
+<div class="scene" id="scene" aria-label="An animated pink envelope">
+<div class="envelope">
+<div class="env-back"></div><div class="letter"><span>For you,</span><b>♡</b><small>with love</small></div>
+<div class="env-front"></div><div class="env-flap"></div><div class="seal">♡</div>
+</div>
+</div>
+<h1>Some words are<br><em>better felt.</em></h1>
+<p class="sub">I kept these little words for you.<br>Will you open them?</p>
+<p class="micro" id="tapHint">tap the envelope to open ♡</p>
+<div class="micro">a little love, a little courage</div>
+</section>
+<section class="page" id="page2">
+<button class="back" data-back="1" aria-label="Back">← back</button><div class="kicker">the little things</div><h1>Things I adore <em>about you</em></h1>
+<p class="sub">Somehow, the smallest things<br>can mean the most.</p>
+<div class="notes">
+<div class="note"><div class="icon">♡</div><h3>Your little ways</h3><p>Hal-hal kecil yang mungkin kamu anggap biasa, tapi somehow selalu berhasil bikin hari terasa lebih baik.</p><div class="note-foot">a tiny detail ✧</div></div>
+<div class="note"><div class="icon">✧</div><h3>Your presence</h3><p>Berada di dekatmu terasa seperti menemukan tempat istirahat setelah hari yang panjang.</p><div class="note-foot">a soft feeling ♡</div></div>
+<div class="note"><div class="icon">୨୧</div><h3>Your smile</h3><p>Ada sesuatu dari senyummu yang ingin kusimpan sebagai kenangan baik.</p><div class="note-foot">a lovely memory ✧</div></div>
+</div><button class="button" data-next="3">And there's more <span>♡</span></button>
+</section>
+<section class="page" id="page3">
+<button class="back" data-back="2" aria-label="Back">← back</button><div class="kicker">a little honesty</div><div class="heart">♡</div><h1>My little <em>confession</em></h1>
+<div class="letterbox">
+  <p>hi salsa, di web ini, boleh aku jujur tentang perasaanku? tidak perlu tau aku siapa, cukup dibaca lalu lupakan. i have crush on you.. senyummu, suaramu, bahkan parasmu, aku tidak menyangka Tuhan memiliki ciptaan yg indah sepertimu, ahh ntah bagaimana perasaan ini mulai bergejolak, namun, di kehidupanku yg satu kali ini, senang rasanya bisa mengagumimu.. </p>
+  <p>mengagumi wanita sepertimu, terkadang membuatku tersadar akan betapa mustahilnya kita untuk bersatu, aku harap semesta selalu berpihak padamu, maaf aku tidak pandai dalam menyusun kata</p>
+  <p>namun aku harap kamu suka.. oh ya, aku akan selalu melihatmu dan mengagumimu dari batas meter yg sudah aku tetapkan, maaf caraku menyatakan cinta ini terlihat sangat tidak gentle, percayalah aku hanya tidak ingin kau tau siapakah pengagum terberatmu selama ini. </p>
+  <p>be happy, salsa, ilysm</p>
+</div><button class="button" data-next="4">Leave a little note <span>♡</span></button>
+</section>
+<section class="page" id="page4">
+<button class="back" data-back="3" aria-label="Back">← back</button><div class="kicker">a space for your words</div><h1>Leave a little <em>note</em></h1>
+<p class="sub">If you'd like, leave a few words here.</p>
+<form id="noteForm"><textarea name="message" placeholder="Write something here..." maxlength="1500" required></textarea><button class="button" id="sendBtn" type="submit">Send note <span>♡</span></button><p class="micro">your words are welcome here ♡</p></form>
+<div id="thanks" hidden><div class="heart">♡</div><h1>Thank you,<br><em>sweet soul.</em></h1><p class="sub">Thank you for taking a moment<br>to leave something behind.</p><div class="thank-quote">May something lovely find its way to you, too.♡ makasi udah mau baca.</div><button class="button" id="restart">Read again</button></div>
+<p id="error" class="error"></p>
+</section>
+<footer>semoga suka yaa <span>♡</span></footer>
+</main>
+<script src="script.js"></script>
+</body></html>
